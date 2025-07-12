@@ -1,1 +1,1 @@
-Welcome to the pdf-mcp-server wiki!
+[Architecture and Process Guide](1_Architecture‐and‐Process‐Guide)
