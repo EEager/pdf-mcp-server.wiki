@@ -1,7 +1,7 @@
 # PDF MCP Server - Architecture & Process Guide
 
 ## ✅전체 아키텍처 개요
-<img width="1311" height="442" alt="1_architecture-overview" src="https://github.com/user-attachments/assets/7b87ce37-f070-4e09-b4cb-d5b4832412fd" />
+<img alt="1_architecture-overview" src="https://github.com/user-attachments/assets/7b87ce37-f070-4e09-b4cb-d5b4832412fd" />
 
 
 ## ✅핵심 구성 요소
